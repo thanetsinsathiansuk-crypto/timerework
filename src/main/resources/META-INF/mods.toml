@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="chronorewind"
+version="1.0.0"
+displayName="Chrono Rewind Aura"
+description="Press B: hostile mobs within 10 blocks are rewound 5 seconds."
